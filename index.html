@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESL Toolkit Ecosystem</title>
+    <meta name="description" content="A comprehensive ESL curriculum and linguistic analysis toolkit for Pakistani learners.">
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Animated Shapes -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+    <div class="bg-shape shape-3"></div>
+
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar glass-panel">
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <h2>ESL Toolkit</h2>
+            </div>
+            
+            <nav class="nav-menu" id="navMenu">
+                <button class="nav-item active" data-target="profile">Learner Profile</button>
+                <button class="nav-item" data-target="phonology">Phonology</button>
+                <button class="nav-item" data-target="morphology">Morphology</button>
+                <button class="nav-item" data-target="syntax">Syntax</button>
+                <button class="nav-item" data-target="lexis">Lexis & Pragmatics</button>
+                <button class="nav-item" data-target="curriculum">Curriculum & Tests</button>
+                <button class="nav-item" style="margin-top: 1rem; border: 1px solid var(--accent);" data-target="ai-tutor">✨ AI Diagnostic Tutor</button>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <p>Version 1.0</p>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="top-header glass-panel">
+                <h1 id="pageTitle">Learner Profile</h1>
+                <div class="header-actions">
+                    <button class="btn-primary" id="themeToggle">Toggle Theme</button>
+                </div>
+            </header>
+
+            <div class="content-wrapper glass-panel">
+                
+                <!-- Sections -->
+                <section id="profile" class="content-section active">
+                    <h2>Pakistani University Students (ESL)</h2>
+                    <p>The first language (L1) for most students is a combination of Urdu and regional languages...</p>
+                    <div class="indicator-cards">
+                        <div class="card glass-card">
+                            <h3>CEFR Level</h3>
+                            <p class="highlight">A2 - B1</p>
+                        </div>
+                        <div class="card glass-card">
+                            <h3>Core Weakness</h3>
+                            <p>Speaking / L1 Interference</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="phonology" class="content-section">
+                    <h2>Phonological Analysis</h2>
+                    <p>Pakistani learners face specific phonetic challenges due to the differences between Urdu and English.</p>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>English Target</th>
+                                <th>Urdu Substitution</th>
+                                <th>Example</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>/v/</td>
+                                <td>/w/</td>
+                                <td><strong>Vest</strong> pronounced as <em>West</em></td>
+                            </tr>
+                            <tr>
+                                <td>/θ/ (thin)</td>
+                                <td>/t̪/ (stop)</td>
+                                <td><strong>Thin</strong> pronounced as <em>Tin</em></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <section id="morphology" class="content-section">
+                    <h2>Morphological Errors</h2>
+                    <p>Review of countable/uncountable nouns and overgeneralization of English suffixes.</p>
+                    <ul class="error-list">
+                        <li class="error-item">
+                            <span class="incorrect">She gave me many advices.</span>
+                            <span class="arrow">➔</span>
+                            <span class="correct">She gave me a lot of advice.</span>
+                        </li>
+                        <li class="error-item">
+                            <span class="incorrect">He did not went.</span>
+                            <span class="arrow">➔</span>
+                            <span class="correct">He did not go.</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <section id="syntax" class="content-section">
+                    <h2>Syntactic Structure</h2>
+                    <p>Transfer of SOV (Subject-Object-Verb) structure and absence of native English 'Do-Support'.</p>
+                    <div class="syntax-demo">
+                        <div class="code-block">
+                            <strong>Urdu SOV:</strong> Main (I) bazar (market) gaya (went).<br>
+                            <strong>English SVO:</strong> I went to the market.
+                        </div>
+                    </div>
+                </section>
+
+                <section id="lexis" class="content-section">
+                    <h2>Lexis & Pragmatics</h2>
+                    <p>Understanding polite modals over direct translation commands.</p>
+                    <div class="card glass-card alert-card">
+                        <h3>Critical Gap: Direct Imperatives</h3>
+                        <p>In Urdu, "Give me your pen" is acceptable among friends. In English, it causes conversational friction. Teach: <em>"May I borrow your pen?"</em></p>
+                    </div>
+                </section>
+
+                <section id="curriculum" class="content-section">
+                    <h2>Curriculum & Assessment</h2>
+                    <p>Diagnostic tests and targeted lesson plans focusing on critical errors.</p>
+                    <p><strong>Lesson 1:</strong> Third-Person Singular '-s' <br>
+                    <strong>Lesson 2:</strong> 'Do-Support' in Questions <br>
+                    <strong>Lesson 3:</strong> Polite Modal Requests</p>
+                    <button class="btn-primary mt-2">Start Diagnostic Test</button>
+                </section>
+
+                <section id="ai-tutor" class="content-section">
+                    <h2>✨ AI Diagnostic Tutor</h2>
+                    <p>Powered by local backend. Paste a student's sentence below to instantly identify interlingual transfer errors, receive an explanation, and generate personalized practice exercises.</p>
+                    
+                    <div class="ai-input-container">
+                        <textarea id="aiInput" class="glass-textarea" placeholder="E.g., He go to university yesterday..."></textarea>
+                        <button class="btn-primary mt-2" id="btnAnalyze">Analyze Writing</button>
+                    </div>
+
+                    <!-- Loading State -->
+                    <div id="aiLoader" class="loader-hidden" style="margin-top: 2rem;">
+                        <p>🧠 AI is analyzing syntax against Urdu transfer patterns...</p>
+                        <div class="spinner"></div>
+                    </div>
+
+                    <!-- AI Results Output (Hidden by default) -->
+                    <div id="aiResults" class="ai-results-hidden mt-2">
+                        <div class="indicator-cards">
+                            <div class="card glass-card alert-card">
+                                <h3>Detected Error</h3>
+                                <p id="outError" class="incorrect">...</p>
+                            </div>
+                            <div class="card glass-card" style="border-left: 4px solid var(--success);">
+                                <h3>Corrected Syntax</h3>
+                                <p id="outCorrection" class="correct">...</p>
+                            </div>
+                        </div>
+
+                        <div class="card glass-card mt-2">
+                            <h3>Linguistic Explanation</h3>
+                            <p id="outExplanation">...</p>
+                        </div>
+
+                        <div class="card glass-card mt-2">
+                            <h3>Auto-Generated Practice</h3>
+                            <ul class="error-list" id="outPracticeList">
+                                <!-- Practice generated here -->
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
